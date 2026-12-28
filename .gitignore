@@ -33,4 +33,8 @@ coverage/
 # Temporary files
 tmp/
 temp/
-config.bat
+
+# environment files
+.env
+.env.*
+!.env.example
